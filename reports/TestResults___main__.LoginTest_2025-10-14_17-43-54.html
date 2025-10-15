@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unittest Results</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12">
+                <h2 class="text-capitalize">Unittest Results</h2>
+                <p class='attribute'><strong>Start Time: </strong>2025-10-14 17:43:54</p>
+                <p class='attribute'><strong>Duration: </strong>30.44 s</p>
+                <p class='attribute'><strong>Summary: </strong>Total: 2, Pass: 1, Error: 1</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-12 col-sm-10 col-md-10">
+                <table class='table table-hover table-responsive'>
+                    <thead>
+                        <tr>
+                            <th>__main__.LoginTest</th>
+                            <th>Status</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class='warning'>
+                            <td class="col-xs-10">test_login_invalid</td>
+                            <td class="col-xs-1">
+                                <span class="label label-warning" style="display:block;width:40px;">Error</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p style="color:maroon;">InvalidSelectorException: Message: invalid selector: Unable to locate an element with the xpath expression  because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '' is not a valid XPath expression.
+  (Session info: chrome=141.0.7390.77); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+0   chromedriver                        0x0000000101f7a1b8 chromedriver + 6107576
+1   chromedriver                        0x0000000101f718ba chromedriver + 6072506
+2   chromedriver                        0x0000000101a10156 chromedriver + 430422
+3   chromedriver                        0x0000000101a16e7c chromedriver + 458364
+4   chromedriver                        0x0000000101a198b3 chromedriver + 469171
+5   chromedriver                        0x0000000101a19963 chromedriver + 469347
+6   chromedriver                        0x0000000101a622b3 chromedriver + 766643
+7   chromedriver                        0x0000000101a62a91 chromedriver + 768657
+8   chromedriver                        0x0000000101ab2f04 chromedriver + 1097476
+9   chromedriver                        0x0000000101a88d5d chromedriver + 925021
+10  chromedriver                        0x0000000101ab021e chromedriver + 1085982
+11  chromedriver                        0x0000000101a88b03 chromedriver + 924419
+12  chromedriver                        0x0000000101a54397 chromedriver + 709527
+13  chromedriver                        0x0000000101a55801 chromedriver + 714753
+14  chromedriver                        0x0000000101f36d30 chromedriver + 5831984
+15  chromedriver                        0x0000000101f3af95 chromedriver + 5848981
+16  chromedriver                        0x0000000101f12347 chromedriver + 5681991
+17  chromedriver                        0x0000000101f3ba2f chromedriver + 5851695
+18  chromedriver                        0x0000000101f017d4 chromedriver + 5613524
+19  chromedriver                        0x0000000101f5ea28 chromedriver + 5995048
+20  chromedriver                        0x0000000101f5ebed chromedriver + 5995501
+21  chromedriver                        0x0000000101f71491 chromedriver + 6071441
+22  libsystem_pthread.dylib             0x00007ff81470f4e1 _pthread_start + 125
+23  libsystem_pthread.dylib             0x00007ff81470af6b thread_start + 15
+</p><p style="color:maroon;">Traceback (most recent call last):
+  File "/Users/user/selenium-python/Sample_Projects/POMProjectDemo/Tests/login.py", line 58, in test_login_invalid
+    message = driver.find_element(By.XPATH, "").text
+              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSelectorException: Message: invalid selector: Unable to locate an element with the xpath expression  because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '' is not a valid XPath expression.
+  (Session info: chrome=141.0.7390.77); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+0   chromedriver                        0x0000000101f7a1b8 chromedriver + 6107576
+1   chromedriver                        0x0000000101f718ba chromedriver + 6072506
+2   chromedriver                        0x0000000101a10156 chromedriver + 430422
+3   chromedriver                        0x0000000101a16e7c chromedriver + 458364
+4   chromedriver                        0x0000000101a198b3 chromedriver + 469171
+5   chromedriver                        0x0000000101a19963 chromedriver + 469347
+6   chromedriver                        0x0000000101a622b3 chromedriver + 766643
+7   chromedriver                        0x0000000101a62a91 chromedriver + 768657
+8   chromedriver                        0x0000000101ab2f04 chromedriver + 1097476
+9   chromedriver                        0x0000000101a88d5d chromedriver + 925021
+10  chromedriver                        0x0000000101ab021e chromedriver + 1085982
+11  chromedriver                        0x0000000101a88b03 chromedriver + 924419
+12  chromedriver                        0x0000000101a54397 chromedriver + 709527
+13  chromedriver                        0x0000000101a55801 chromedriver + 714753
+14  chromedriver                        0x0000000101f36d30 chromedriver + 5831984
+15  chromedriver                        0x0000000101f3af95 chromedriver + 5848981
+16  chromedriver                        0x0000000101f12347 chromedriver + 5681991
+17  chromedriver                        0x0000000101f3ba2f chromedriver + 5851695
+18  chromedriver                        0x0000000101f017d4 chromedriver + 5613524
+19  chromedriver                        0x0000000101f5ea28 chromedriver + 5995048
+20  chromedriver                        0x0000000101f5ebed chromedriver + 5995501
+21  chromedriver                        0x0000000101f71491 chromedriver + 6071441
+22  libsystem_pthread.dylib             0x00007ff81470f4e1 _pthread_start + 125
+23  libsystem_pthread.dylib             0x00007ff81470af6b thread_start + 15
+
+</p>
+                            </td>
+                        </tr>
+                        <tr class='success'>
+                            <td class="col-xs-10">test_login_valid</td>
+                            <td class="col-xs-1">
+                                <span class="label label-success" style="display:block;width:40px;">Pass</span>
+                            </td>
+                            <td class="col-xs-1">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                Total: 2, Pass: 1, Error: 1 -- Duration: 30.44 s
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $('td').on('click', '.btn', function(e){
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                var $this = $(this);
+                var $nextRow = $this.closest('tr').next('tr');
+                $nextRow.slideToggle("fast");
+                $this.text(function(i, text){
+                    if (text === 'View') {
+                        return 'Hide';
+                    } else {
+                        return 'View';
+                    };
+                });
+            });
+        });
+    </script>
+</body>
+</html

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Unittest Results</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12">
+                <h2 class="text-capitalize">Unittest Results</h2>
+                <p class='attribute'><strong>Start Time: </strong>2025-10-14 17:53:40</p>
+                <p class='attribute'><strong>Duration: </strong>43.98 s</p>
+                <p class='attribute'><strong>Summary: </strong>Total: 2, Pass: 1, Error: 1</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-12 col-sm-10 col-md-10">
+                <table class='table table-hover table-responsive'>
+                    <thead>
+                        <tr>
+                            <th>__main__.LoginTest</th>
+                            <th>Status</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class='warning'>
+                            <td class="col-xs-10">test_login_invalid</td>
+                            <td class="col-xs-1">
+                                <span class="label label-warning" style="display:block;width:40px;">Error</span>
+                            </td>
+                            <td class="col-xs-1">
+                                <button class="btn btn-default btn-xs">View</button>
+                            </td>
+                        </tr>
+                        <tr style="display:none;">
+                            <td class="col-xs-9" colspan="3"><p style="color:maroon;">TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x00000001086f61b8 chromedriver + 6107576
+1   chromedriver                        0x00000001086ed8ba chromedriver + 6072506
+2   chromedriver                        0x000000010818c156 chromedriver + 430422
+3   chromedriver                        0x00000001081de7d1 chromedriver + 767953
+4   chromedriver                        0x00000001081dea91 chromedriver + 768657
+5   chromedriver                        0x000000010822ef04 chromedriver + 1097476
+6   chromedriver                        0x0000000108204d5d chromedriver + 925021
+7   chromedriver                        0x000000010822c21e chromedriver + 1085982
+8   chromedriver                        0x0000000108204b03 chromedriver + 924419
+9   chromedriver                        0x00000001081d0397 chromedriver + 709527
+10  chromedriver                        0x00000001081d1801 chromedriver + 714753
+11  chromedriver                        0x00000001086b2d30 chromedriver + 5831984
+12  chromedriver                        0x00000001086b6f95 chromedriver + 5848981
+13  chromedriver                        0x000000010868e347 chromedriver + 5681991
+14  chromedriver                        0x00000001086b7a2f chromedriver + 5851695
+15  chromedriver                        0x000000010867d7d4 chromedriver + 5613524
+16  chromedriver                        0x00000001086daa28 chromedriver + 5995048
+17  chromedriver                        0x00000001086dabed chromedriver + 5995501
+18  chromedriver                        0x00000001086ed491 chromedriver + 6071441
+19  libsystem_pthread.dylib             0x00007ff81470f4e1 _pthread_start + 125
+20  libsystem_pthread.dylib             0x00007ff81470af6b thread_start + 15
+</p><p style="color:maroon;">Traceback (most recent call last):
+  File "/Users/user/selenium-python/Sample_Projects/POMProjectDemo/Tests/login.py", line 60, in test_login_invalid
+    error_message = wait.until(EC.visibility_of_element_located(
+        (By.XPATH, "//p[contains(text(), 'Invalid credentials')]")
+    ))
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/support/wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x00000001086f61b8 chromedriver + 6107576
+1   chromedriver                        0x00000001086ed8ba chromedriver + 6072506
+2   chromedriver                        0x000000010818c156 chromedriver + 430422
+3   chromedriver                        0x00000001081de7d1 chromedriver + 767953
+4   chromedriver                        0x00000001081dea91 chromedriver + 768657
+5   chromedriver                        0x000000010822ef04 chromedriver + 1097476
+6   chromedriver                        0x0000000108204d5d chromedriver + 925021
+7   chromedriver                        0x000000010822c21e chromedriver + 1085982
+8   chromedriver                        0x0000000108204b03 chromedriver + 924419
+9   chromedriver                        0x00000001081d0397 chromedriver + 709527
+10  chromedriver                        0x00000001081d1801 chromedriver + 714753
+11  chromedriver                        0x00000001086b2d30 chromedriver + 5831984
+12  chromedriver                        0x00000001086b6f95 chromedriver + 5848981
+13  chromedriver                        0x000000010868e347 chromedriver + 5681991
+14  chromedriver                        0x00000001086b7a2f chromedriver + 5851695
+15  chromedriver                        0x000000010867d7d4 chromedriver + 5613524
+16  chromedriver                        0x00000001086daa28 chromedriver + 5995048
+17  chromedriver                        0x00000001086dabed chromedriver + 5995501
+18  chromedriver                        0x00000001086ed491 chromedriver + 6071441
+19  libsystem_pthread.dylib             0x00007ff81470f4e1 _pthread_start + 125
+20  libsystem_pthread.dylib             0x00007ff81470af6b thread_start + 15
+
+</p>
+                            </td>
+                        </tr>
+                        <tr class='success'>
+                            <td class="col-xs-10">test_login_valid</td>
+                            <td class="col-xs-1">
+                                <span class="label label-success" style="display:block;width:40px;">Pass</span>
+                            </td>
+                            <td class="col-xs-1">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                Total: 2, Pass: 1, Error: 1 -- Duration: 43.98 s
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $('td').on('click', '.btn', function(e){
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                var $this = $(this);
+                var $nextRow = $this.closest('tr').next('tr');
+                $nextRow.slideToggle("fast");
+                $this.text(function(i, text){
+                    if (text === 'View') {
+                        return 'Hide';
+                    } else {
+                        return 'View';
+                    };
+                });
+            });
+        });
+    </script>
+</body>
+</html
